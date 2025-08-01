@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="categories.html" class="active">Categories</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button id="toggle-theme">🌙 Light Mode</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>📚 Quote Categories</h1>
+      
+        <select id="categorySelect">
+          <option value="motivation">💪 Motivation</option>
+          <option value="love">❤️ Love</option>
+          <option value="pain">🔥 Pain & Growth</option>
+          <option value="hustle">🚀 Hustle & Success</option>
+        </select>
+      
+        <div id="quoteList"></div>
+
+        <footer>
+            <p>&copy; 2025 Orlamzi | Spreading wisdom, one quote at a time ✨</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="theme.js"></script>
+    <script src="category.js"></script>
+
+</body>
+</html>
